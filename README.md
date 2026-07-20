@@ -12,6 +12,13 @@ This repository contains all the knowledge and specifications needed to develop 
 
 ## Contents
 
+- **[RESUME_TO_OFFER_ARCHETYPE.md](RESUME_TO_OFFER_ARCHETYPE.md)** - Context for the **Resume-to-Offer** course archetype: candidate-specific, company-targeted interview preparation whose syllabus is *derived* from a resume × a target company rather than authored in advance. Covers:
+  - How this archetype differs from a subject-teaching technical course
+  - The fixed chapter pipeline (Target Lock → Company Dossier → Resume Audit & Score → Tech Stack Defined → Introduction → Gap Map → Round Prep → Readiness Call)
+  - Provenance tagging for company process facts
+  - Archetype non-negotiables (no fabricated company facts, auditable scores, private-by-default, honest verdicts)
+  - Registration schema (`archetype`, `visibility`)
+
 - **[COURSE_CREATION_GUIDE.md](COURSE_CREATION_GUIDE.md)** - Complete course creation specification including:
   - Repository architecture and structure
   - Configuration file hierarchy
