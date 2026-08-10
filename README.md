@@ -19,6 +19,13 @@ This repository contains all the knowledge and specifications needed to develop 
   - Archetype non-negotiables (no fabricated company facts, auditable scores, private-by-default, honest verdicts)
   - Registration schema (`archetype`, `visibility`)
 
+- **[LEARNER_EXPERIENCE_DESIGN.md](LEARNER_EXPERIENCE_DESIGN.md)** - *(proposal, not yet ratified)* How courses should **look and feel**, raised because delivered chapters read as dense prose. Covers:
+  - Why a marketing landing page and a study chapter need opposite designs
+  - What transfers from reference products (journey framing, time costs, comparison tables, own-progress counters) and what must be refused (invented social proof, sales urgency, decorative imagery)
+  - Seven concrete design moves, ordered by value per hour
+  - The content-side / renderer-side split, and which work is blocked on which
+  - Constraints that do not move regardless of presentation
+
 - **[COURSE_CREATION_GUIDE.md](COURSE_CREATION_GUIDE.md)** - Complete course creation specification including:
   - Repository architecture and structure
   - Configuration file hierarchy

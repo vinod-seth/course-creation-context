@@ -1,7 +1,7 @@
 ---
 description: Creation context for Resume-to-Offer courses — candidate-specific, company-targeted interview preparation generated from a resume and a target role
 tags: [resume-to-offer, interview-prep, course-archetype, personalization]
-last_verified: 2026-07-14
+last_verified: 2026-07-31
 ---
 
 # Resume-to-Offer: Course Archetype Context
@@ -24,7 +24,7 @@ Three consequences follow, and every rule in this archetype descends from them:
 | **Audience** | Many learners, one curriculum | **One candidate.** Two people targeting the same company get different courses |
 | **Success** | Learner understands the subject | Candidate **survives interrogation** on claims they already made in writing |
 | **Content source** | The domain | The candidate's own artifacts + verifiable company facts |
-| **Failure mode** | Learner is confused | Candidate is **caught overclaiming**, or prepared for the wrong loop |
+| **Failure mode** | Learner is confused | Candidate is **caught overclaiming**, prepared for the wrong loop, or **left with a diagnosed gap and no way to close it** |
 
 The defining constraint: **the candidate has already made written claims.** A resume is a set of assertions that an interviewer will audit. This archetype does not teach new material first — it first makes the candidate defensible on what they already wrote.
 
@@ -71,10 +71,19 @@ The diff between Chapter 2's audit and Chapter 1's bar, ordered into a plan with
 
 **Rule:** the plan is ordered by *risk-weighted gap*, not by what is pleasant to study. Strong candidates over-prepare their strengths; the plan must resist that.
 
-### Chapters 6…N — Round Prep
+### Chapter 6 — The Metric Vault: Recovery, Regeneration & Reproduction
+Chapter 2 produces a ledger of unbacked numbers. This chapter closes it, and it is what keeps the archetype equitable.
+
+Every unbacked number is routed to one of three tiers: **recover** it from an existing artifact, **regenerate** it by re-running the measurement, or **reframe** the claim honestly with a prepared spoken answer and a resume edit. A placeholder with no route is a defect.
+
+Regeneration ships as **one reproduction notebook per resume project**, with a path for candidates whose artifacts survived and a reduced free-tier path for those whose did not. Every emitted number is stamped with what produced it — artifact, subset size, seed, hardware, date — and the notebook emits the spoken sentence with that scope inside it, so a smaller re-run is stated as the smaller claim it is.
+
+**Why it exists:** the candidates this archetype should serve hardest are the ones whose project is real but whose evaluation never happened, because they had one consumer GPU, no supervisor, and a deadline. Handing them a placeholder diagnoses the problem and leaves them with it. Handing them a value would be worse — a candidate who cannot answer the decomposition follow-up converts a survivable *"my evaluation was incomplete"* into an unsurvivable *"this person stated a result that does not exist."* Regeneration gives them a real number **and** the evaluation skill whose absence caused the gap.
+
+### Chapters 7…N — Round Prep
 One module per round type in the dossier. This is where subject-matter depth lives, and where technical-course guidelines fully apply.
 
-**Reference implementation:** `local-courses-repo/Applied-Scientist-Interview-Gauntlet` — the gamified per-round model (tiered mastery, defense-scored XP, boss fights, floor-hit mapping, armory notebooks).
+**Reference implementation:** `local-courses-repo/Applied-Scientist-Interview-Gauntlet` — the per-round model (plainly-stated mastery, depth-focused mock rounds, gap logging, armory notebooks). Note the distinction from Chapter 6: armory notebooks teach mechanisms on synthetic data, reproduction notebooks measure the candidate's own work.
 
 ### Final — Mock Loop & Readiness Call
 Full simulated loop, re-score against Chapter 2's baseline, and an honest go/no-go with the delta made visible.
@@ -92,7 +101,7 @@ Full simulated loop, re-score against Chapter 2's baseline, and an honest go/no-
 | Target company | Yes | Drives the dossier |
 | Target role + level | Yes | Level determines the bar |
 | Job description | Strongly preferred | Resolves `⚠️ JD-DEPENDENT` branches |
-| Candidate's run logs / project artifacts | Preferred | The only legitimate source of project metrics |
+| Candidate's run logs / project artifacts | Preferred | A legitimate source of project metrics. Where they are missing, Chapter 6 regenerates the number from the candidate's own re-run — the course never supplies one |
 | Recruiter process notes | Preferred | Highest-authority process source |
 
 ### Produced artifacts
@@ -101,6 +110,8 @@ Full simulated loop, re-score against Chapter 2's baseline, and an honest go/no-
 - `GAP_MAP.md` — ordered, risk-weighted
 - `INTRODUCTION.md` — base + per-round variants
 - `PROGRESS.md` — tracker, including a **Claim Vault** (the `[FILL: metric]` ledger)
+- `dossier/06_metric_vault_*.md` — every unbacked number routed to recover / regenerate / reframe
+- `projects/<nn>_<slug>/reproduce_*.ipynb` — one reproduction notebook per resume project, free-tier runnable, registered under `modes.notebook`
 - Per-round modules following technical-course guidelines
 
 ---
@@ -124,7 +135,7 @@ Company process facts are volatile, vary by team and geography, and are the easi
 ## 5. Non-Negotiables
 
 Inherited from the standard packs, unchanged:
-1. **Never fabricate candidate metrics.** Numbers come from the candidate's own logs; unfilled slots are `[FILL: metric]` and stay qualitative. An unsupported number is worse than an honest qualitative statement.
+1. **Never fabricate candidate metrics — and never leave a placeholder unrouted.** Every number comes from the candidate's own artifact or their own re-run. The course supplies no value, not as an example, an estimate, or a plausible default. But a bare `[FILL: metric]` is also not an acceptable end state: each one is routed to *recover*, *regenerate* (Chapter 6's reproduction notebooks), or *reframe* honestly. Synthetic values may be used for drills only, visibly fenced as a fictional run, and never enter the vault, the introduction, a story, or a resume line.
 2. Originality/attribution, structural taxonomy, pedagogical clarity, hover glossary (guideline 04), quiz volume (guideline 05).
 3. `⚠️ JD-DEPENDENT` flags wherever the answer changes with role, level, or team.
 
@@ -160,4 +171,4 @@ Register under the interview-prep category, consistent with the existing config 
 
 - Generation: `course-generation-guidelines/interview_prep/` — 01 pipeline · 02 dossier sourcing · 03 resume audit & scoring · 04 candidate data & PII
 - Review: `course-review-guidelines/interview_prep_review_guidelines.md`
-- Reference implementation: `local-courses-repo/Applied-Scientist-Interview-Gauntlet` (Chapters 6…N model)
+- Reference implementation: `local-courses-repo/Applied-Scientist-Interview-Gauntlet` (Chapter 6 metric vault + `projects/` notebooks, and the Chapters 7…N round-prep model)
