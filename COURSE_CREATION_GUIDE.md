@@ -99,7 +99,7 @@ Defines individual courses with full metadata.
     "thumbnail": "/devops_thumbnail.png",
     "tags": ["DevOps", "CI/CD", "Azure", "Infrastructure"],
     "repository": {
-      "owner": "vinod-seth",
+      "owner": "courseflow-content",
       "name": "devops-fundamentals",
       "branch": "main"
     }
@@ -124,11 +124,13 @@ Defines individual courses with full metadata.
 ### Repository Object
 ```json
 {
-  "owner": "vinod-seth",
+  "owner": "courseflow-content",
   "name": "course-repo-name",
   "branch": "main"
 }
 ```
+
+Course repositories live in the `courseflow-content` organisation. The portal can't read private repositories under any other owner, and hides those courses. It reads only the branch named here.
 
 ## Course Creation Workflow
 
@@ -297,7 +299,7 @@ git push origin main
     "thumbnail": "/devops_thumbnail.png",
     "tags": ["DevOps", "CI/CD", "Azure", "Infrastructure", "Automation"],
     "repository": {
-      "owner": "vinod-seth",
+      "owner": "courseflow-content",
       "name": "devops-fundamentals",
       "branch": "main"
     }

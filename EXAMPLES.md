@@ -32,7 +32,7 @@ This directory contains reference examples of course configurations used in the 
     "thumbnail": "/devops_thumbnail.png",
     "tags": ["DevOps", "CI/CD", "Azure", "Infrastructure", "Automation"],
     "repository": {
-      "owner": "vinod-seth",
+      "owner": "courseflow-content",
       "name": "devops-fundamentals",
       "branch": "main"
     }
@@ -97,7 +97,7 @@ This directory contains reference examples of course configurations used in the 
         "thumbnail": "/genai_thumbnail.png",
         "tags": ["Azure", "AI", "Machine Learning"],
         "repository": {
-          "owner": "vinod-seth",
+          "owner": "courseflow-content",
           "name": "azure-ai-content",
           "branch": "main"
         }
@@ -125,7 +125,7 @@ This directory contains reference examples of course configurations used in the 
     "thumbnail": "/genai_thumbnail.png",
     "tags": ["GenAI", "Prompt Engineering", "LLM"],
     "repository": {
-      "owner": "vinod-seth",
+      "owner": "courseflow-content",
       "name": "Prompt-Engineering-Mastery",
       "branch": "main"
     }

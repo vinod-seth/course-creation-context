@@ -19,6 +19,11 @@ This repository contains all the knowledge and specifications needed to develop 
   - Archetype non-negotiables (no fabricated company facts, auditable scores, private-by-default, honest verdicts)
   - Registration schema (`archetype`, `visibility`)
 
+- **[ML_TUTORIAL_ARCHETYPE.md](ML_TUTORIAL_ARCHETYPE.md)** - How to plan, set up and publish a **machine-learning tutorial** for beginners. Covers:
+  - First decisions, the module skeleton and the files each lesson ships
+  - Registering lessons with all three modes, hosting, and what to expect after a push
+  - Works with the [ML Tutorial Checklist](../course-generation-guidelines/generic/07_ml_tutorial_checklist.md), which must be read before generating
+
 - **[LEARNER_EXPERIENCE_DESIGN.md](LEARNER_EXPERIENCE_DESIGN.md)** - *(proposal, not yet ratified)* How courses should **look and feel**, raised because delivered chapters read as dense prose. Covers:
   - Why a marketing landing page and a study chapter need opposite designs
   - What transfers from reference products (journey framing, time costs, comparison tables, own-progress counters) and what must be refused (invented social proof, sales urgency, decorative imagery)

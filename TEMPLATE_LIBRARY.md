@@ -20,9 +20,15 @@ Central repository of templates used to generate course content and assessments.
 ````
 # {{lesson.title}}
 
-## Objective
+🔗 **So far:** {{lesson.previous_link}}
 
-{{lesson.objective}}
+## 🟢 What Is {{lesson.topic}}?
+
+{{lesson.definition_and_everyday_example}}
+
+**Why we need it.** {{lesson.why}}
+
+**What we'll do.** {{lesson.what_we_do}}
 
 ## Content
 
@@ -31,6 +37,8 @@ Central repository of templates used to generate course content and assessments.
 ## Exercise
 
 {{lesson.exercise}}
+
+**Next:** {{lesson.why_next}}
 ````
 
 ## Versioning
