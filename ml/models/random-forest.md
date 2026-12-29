@@ -1,6 +1,6 @@
 # Model Sheet: Random Forest
 
-**Status:** Draft, needs approval. Nothing here has been built, measured or searched on the web yet.
+**Status:** Project approved on 2026-12-29. The dataset is built and checked. The outline is waiting for approval, and no lessons are written yet.
 **Course type:** [Predict a group](../../../course-generation-guidelines/ml/course_types.md)
 
 ## The model
@@ -22,13 +22,13 @@
 
 ## The project
 
-| Question | Suggested answer |
+| Question | Answer |
 |:---|:---|
 | What is one row? | One second-hand item listed for sale online. **Did it sell within a week?** |
-| What must be true of the data? | **Many weak clues, and none strong alone**, so one tree changes a lot and a forest really wins. We check this before writing lessons. If the forest doesn't win, we change the project and don't force the result. |
-| Possible columns | Price against similar items, number of photos, length of the description, condition, age of the item, seller's past sales, reply time, distance to the town centre, day listed, type of item |
-| Leaking column | Payment method, which is filled in only after a sale |
-| Cost of each mistake | A paid boost that wasn't needed, against an item left unsold |
+| What must be true of the data? | **Many weak clues, and none strong alone**, so one tree changes a lot and a forest really wins. Checked on training rows: no column alone passes an AUC of 0.67, and the forest (0.841) beats one tree (0.727) and logistic regression (0.763) in all 15 checks. |
+| Columns | Price against similar items, number of photos, length of the description, condition, age of the item, seller's past sales, reply time, distance to the town centre, delivery, day listed, type of item |
+| Leaking columns | Payment method, which is filled in only after a sale, and first-week views, which are known too late |
+| Cost of each mistake | A pickup van booked for nothing (₹40), against a rush pickup (₹100). We dropped the first idea, a paid boost, because a boost would itself change whether the item sells. |
 
 It must not repeat Module 6 of *Data Science & GenAI*, which builds a forest on loan applications.
 
@@ -50,14 +50,14 @@ It must not repeat Module 6 of *Data Science & GenAI*, which builds a forest on 
 
 Module 6 already uses bus passengers for this idea, and Lesson 5.5 of Decision Trees uses a jumpy luggage scale. Asking friends about a restaurant and getting a second doctor's opinion are widely used elsewhere, so avoid them too.
 
-| For | Comparison to search first | Searched? |
+| For | Comparison | Searched? |
 |:---|:---|:---|
-| Meet the forest | Neighbours guessing when the power will come back, each knowing a different part of the street | No |
-| Random rows | Each cook tests a recipe with a different handful from the same sack of rice | No |
-| Random columns | Reading the same room from different windows | No |
-| Out-of-bag | A question checked only by people who haven't seen its answer | No |
+| Meet the forest | Neighbours guessing when the power will come back, each knowing a different part of the street | Yes, no match |
+| Random rows | Each cook tests a recipe with a different handful from the same sack of rice | Yes, no match |
+| Random columns | Reading the same room from different windows | Yes, no match |
+| Out-of-bag | A question checked only by people who haven't seen its answer | Yes, no match |
 
-## Open questions for the owner
+## Decisions
 
-1. Is the second-hand items project right, or would you prefer another?
-2. Should students finish Decision Trees first? The suggestion is **no**: Lesson 1.2 explains a tree in one short section, and links to that course.
+- **Project:** second-hand items, approved. The full plan is the course's `OUTLINE.md`.
+- **Students don't need Decision Trees first.** Lesson 1.2 explains a tree in one short section, and links to that course.

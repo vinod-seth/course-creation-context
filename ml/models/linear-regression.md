@@ -1,6 +1,6 @@
 # Model Sheet: Linear Regression
 
-**Status:** Course finished, version 1.2.1
+**Status:** Course finished, version 1.2.2
 **Course type:** [Predict a number](../../../course-generation-guidelines/ml/course_types.md)
 
 ## The model
@@ -35,4 +35,3 @@ Found by searching the reading pages for each topic name. Not fixed, because the
 - The loss is explained in words and a table. It has no formula with symbols (M3).
 - "Underfitting", "generalization" and "convergence" aren't named (M6).
 - Early stopping isn't mentioned (M7).
-- There is no originality report, so we can't show what was searched (O2). Search its comparisons and write one.

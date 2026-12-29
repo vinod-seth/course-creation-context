@@ -14,16 +14,16 @@ After choosing a new one, search the web for it (Core rule O1), log the search i
 | Explore | Buying a used car | Viewing a flat | Second-hand bicycle |
 | Clean | Proofreading a form | Phone contacts | Guest list |
 | Split | Learning to drive | A recipe tested by someone else | Treasure hunt |
-| Prepare | Washing or chopping vegetables | A form read by a machine | Coins in a vending machine |
+| Prepare | A travel adapter for a plug | A form read by a machine | Coins in a vending machine |
 | Baseline | A bakery's hundred loaves | Walk or taxi | Open window or air cooler |
 | How it works | Placing a bus stop | Placing a bus stop on the S-curve | A drawer of old pens |
 | Growing | | | A cupboard into two boxes |
 | Log loss | | Two strangers giving directions | |
-| How it learns | Walking downhill in fog | Heat under a rice pot | |
+| How it learns | Focusing binoculars | Heat under a rice pot | |
 | Hyperparameters | Washing-machine settings | Looking for a ring on a beach | An editor's word limit |
 | Fit | A tailor's measurements | Bus mornings | Key-cutting machine |
 | Measure | Repeated readings at the doctor's | Whom to ring first | Shopping list |
-| Validate | Five exams | Walk to the station | Directions to your home |
+| Validate | Phone signal in five rooms | Walk to the station | Directions to your home |
 | Improve | Too-salty soup | Better facts | Newspaper photo under a magnifier; monthly subscriptions |
 | Diagnose | Engine knock | | Worn shoe soles |
 | Cut-off | | A phone call | Two alarms before a flight |
@@ -31,7 +31,7 @@ After choosing a new one, search the web for it (Core rule O1), log the search i
 | Explain | Itemised bill | | Mechanic showing the worn part |
 | Save | Saving a game | | Labelled frozen meal |
 | Combined effects | Salt and lemon | | |
-| Ridge and lasso | Flight weight limit | Brakes | |
+| Ridge and lasso | A telegram charged by the word | Brakes | |
 | Early stopping | | Whipping cream into butter | |
 | Assumptions | The oven in a recipe | | |
 | Statistics report | Opinion poll, plus or minus 3 | | |
@@ -48,4 +48,4 @@ After choosing a new one, search the web for it (Core rule O1), log the search i
 
 We found them already published for the same idea, or they're so common that everyone uses them:
 
-fruit ripening or sorting fruit · dimmer switch · chance of rain · tuning a guitar · trying a restaurant several times · music practice plan · hours studied against passing · "twenty questions"
+washing and chopping vegetables (prepare) · a foggy hill (learning) · exams (validate) · a packed suitcase or a watered garden (ridge and lasso) · a jury, a crowd or a second opinion (random forest) · fruit ripening or sorting fruit · dimmer switch · chance of rain · tuning a guitar · trying a restaurant several times · music practice plan · hours studied against passing · "twenty questions"
