@@ -238,12 +238,12 @@ Before pushing to repository:
 ### Initial Setup
 ```bash
 # Clone or initialize repository
-git clone https://github.com/vinod-seth/course-repo.git
+git clone https://github.com/courseflow-content/course-repo.git
 cd course-repo
 
 # Or if initializing fresh:
 git init
-git remote add origin https://github.com/vinod-seth/course-repo.git
+git remote add origin https://github.com/courseflow-content/course-repo.git
 ```
 
 ### Adding Course Configs
@@ -330,7 +330,7 @@ For developing an application to autonomously create courses:
    - Thumbnail URL or path
 
 2. **Repository Information**
-   - GitHub owner (default: "vinod-seth")
+   - GitHub owner (default: "courseflow-content")
    - Repository name
    - Branch (default: "main")
 
@@ -381,7 +381,7 @@ For developing an application to autonomously create courses:
 
 ## References
 
-- **Course Repo**: https://github.com/vinod-seth/course-repo
+- **Course Repo**: https://github.com/courseflow-content/course-repo
 - **Repository Structure**: Nested JSON configuration system
 - **Supported Categories**: Cloud, Data Science, GenAI, DevOps
 - **Git Workflow**: Standard fork/PR or direct push to main

@@ -170,5 +170,5 @@ Register under the interview-prep category, consistent with the existing config 
 ## 7. Related Guidelines
 
 - Generation: `course-generation-guidelines/interview_prep/` — 01 pipeline · 02 dossier sourcing · 03 resume audit & scoring · 04 candidate data & PII
-- Review: `course-review-guidelines/interview_prep_review_guidelines.md`
+- Review: `course-review-guidelines/resume_to_offer_review_guidelines.md`
 - Reference implementation: `local-courses-repo/Applied-Scientist-Interview-Gauntlet` (Chapter 6 metric vault + `projects/` notebooks, and the Chapters 7…N round-prep model)

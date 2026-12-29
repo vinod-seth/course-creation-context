@@ -281,7 +281,7 @@ Success Response:
     "config/categories.json"
   ],
   "commit_hash": "abc123def456",
-  "repository_url": "https://github.com/vinod-seth/course-repo"
+  "repository_url": "https://github.com/courseflow-content/course-repo"
 }
 ```
 
@@ -345,7 +345,7 @@ python-dotenv>=0.19.0    # Environment variables
 ## Configuration
 
 ```
-COURSE_REPO_URL: https://github.com/vinod-seth/course-repo.git
+COURSE_REPO_URL: https://github.com/courseflow-content/course-repo.git
 COURSE_REPO_PATH: /tmp/course-repo
 GIT_AUTHOR_NAME: Course Creation Bot
 GIT_AUTHOR_EMAIL: bot@example.com
