@@ -26,10 +26,10 @@ After choosing a new one, search the web for it (Core rule O1), log the search i
 | Validate | Phone signal in five rooms | Walk to the station | Directions to your home | A quiz question tried on people who haven't seen the answer |
 | Improve | Too-salty soup | Better facts | Newspaper photo under a magnifier; monthly subscriptions | Coats of paint on a wall (trees); backpack straps (tuning) |
 | Diagnose | Engine knock | | Worn shoe soles | A puncture found under water |
-| Cut-off | | A phone call | Two alarms before a flight | |
-| Final test | Driving test | | Wrapped present | |
-| Explain | Itemised bill | | Mechanic showing the worn part | |
-| Save | Saving a game | | Labelled frozen meal | |
+| Cut-off | | A phone call | Two alarms before a flight | Filling the tank before a long empty road |
+| Final test | Driving test | | Wrapped present | An instant camera with one sheet left |
+| Explain | Itemised bill | | Mechanic showing the worn part | Unlabelled fuses in an old flat |
+| Save | Saving a game | | Labelled frozen meal | Lending a board game with rules and pieces |
 | Combined effects | Salt and lemon | | | |
 | Ridge and lasso | A telegram charged by the word | Brakes | | |
 | Early stopping | | Whipping cream into butter | | |
