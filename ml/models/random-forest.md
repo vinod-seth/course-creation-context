@@ -1,6 +1,6 @@
 # Model Sheet: Random Forest
 
-**Status:** Project approved on 2026-12-29. The dataset is built and checked. The outline is waiting for approval, and no lessons are written yet.
+**Status:** Project approved on 2026-12-29. The dataset, Chapters 1 to 3 and the playground are written and checked. Chapters 4 and 5 are next.
 **Course type:** [Predict a group](../../../course-generation-guidelines/ml/course_types.md)
 
 ## The model

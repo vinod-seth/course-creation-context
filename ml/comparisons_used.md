@@ -17,15 +17,15 @@ After choosing a new one, search the web for it (Core rule O1), log the search i
 | Prepare | A travel adapter for a plug | A form read by a machine | Coins in a vending machine | Loose tomatoes at a self-service till |
 | Baseline | A bakery's hundred loaves | Walk or taxi | Open window or air cooler | Ordinary post or express |
 | How it works | Placing a bus stop | Placing a bus stop on the S-curve | A drawer of old pens | |
-| Growing | | | A cupboard into two boxes | |
+| Growing | | | A cupboard into two boxes | Handfuls of rice from one sack (rows); a room seen through different windows (columns) |
 | Log loss | | Two strangers giving directions | | |
 | How it learns | Focusing binoculars | Heat under a rice pot | | |
-| Hyperparameters | Washing-machine settings | Looking for a ring on a beach | An editor's word limit | |
-| Fit | A tailor's measurements | Bus mornings | Key-cutting machine | |
-| Measure | Repeated readings at the doctor's | Whom to ring first | Shopping list | |
-| Validate | Phone signal in five rooms | Walk to the station | Directions to your home | |
-| Improve | Too-salty soup | Better facts | Newspaper photo under a magnifier; monthly subscriptions | |
-| Diagnose | Engine knock | | Worn shoe soles | |
+| Hyperparameters | Washing-machine settings | Looking for a ring on a beach | An editor's word limit | A school's head and its teachers |
+| Fit | A tailor's measurements | Bus mornings | Key-cutting machine | A blanket knitted square by square |
+| Measure | Repeated readings at the doctor's | Whom to ring first | Shopping list | Family bags on the airport belt |
+| Validate | Phone signal in five rooms | Walk to the station | Directions to your home | A quiz question tried on people who haven't seen the answer |
+| Improve | Too-salty soup | Better facts | Newspaper photo under a magnifier; monthly subscriptions | Coats of paint on a wall (trees); backpack straps (tuning) |
+| Diagnose | Engine knock | | Worn shoe soles | A puncture found under water |
 | Cut-off | | A phone call | Two alarms before a flight | |
 | Final test | Driving test | | Wrapped present | |
 | Explain | Itemised bill | | Mechanic showing the worn part | |
