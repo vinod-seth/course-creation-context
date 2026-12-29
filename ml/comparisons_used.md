@@ -4,43 +4,44 @@ Look here before choosing a comparison for a new course. **Don't reuse one for t
 
 After choosing a new one, search the web for it (Core rule O1), log the search in the course's originality report, and add it here.
 
-| Topic | Linear Regression | Logistic Regression | Decision Trees |
-|:---|:---|:---|:---|
-| Meet the model | Taxi fare | Seat on the morning bus; a film rating for the squeeze | Post-office counter |
-| The idea by hand | | | Forks and spoons |
-| Scoring | A football season | Cooking for a guest who might not come | |
-| Reading the model | | | Hospital signs |
-| Frame | Address given to a taxi driver | "Get something for dinner" | Asking a tailor to "make something nice" |
-| Explore | Buying a used car | Viewing a flat | Second-hand bicycle |
-| Clean | Proofreading a form | Phone contacts | Guest list |
-| Split | Learning to drive | A recipe tested by someone else | Treasure hunt |
-| Prepare | A travel adapter for a plug | A form read by a machine | Coins in a vending machine |
-| Baseline | A bakery's hundred loaves | Walk or taxi | Open window or air cooler |
-| How it works | Placing a bus stop | Placing a bus stop on the S-curve | A drawer of old pens |
-| Growing | | | A cupboard into two boxes |
-| Log loss | | Two strangers giving directions | |
-| How it learns | Focusing binoculars | Heat under a rice pot | |
-| Hyperparameters | Washing-machine settings | Looking for a ring on a beach | An editor's word limit |
-| Fit | A tailor's measurements | Bus mornings | Key-cutting machine |
-| Measure | Repeated readings at the doctor's | Whom to ring first | Shopping list |
-| Validate | Phone signal in five rooms | Walk to the station | Directions to your home |
-| Improve | Too-salty soup | Better facts | Newspaper photo under a magnifier; monthly subscriptions |
-| Diagnose | Engine knock | | Worn shoe soles |
-| Cut-off | | A phone call | Two alarms before a flight |
-| Final test | Driving test | | Wrapped present |
-| Explain | Itemised bill | | Mechanic showing the worn part |
-| Save | Saving a game | | Labelled frozen meal |
-| Combined effects | Salt and lemon | | |
-| Ridge and lasso | A telegram charged by the word | Brakes | |
-| Early stopping | | Whipping cream into butter | |
-| Assumptions | The oven in a recipe | | |
-| Statistics report | Opinion poll, plus or minus 3 | | |
-| Rare yes | | Lost parcels | |
-| Importance trap | | | Who talks most in a meeting |
-| Predicting a number | | | Car-park price steps |
-| Blanks | | | A watch without a price tag |
-| Gini or entropy | | | Celsius and Fahrenheit |
-| Many trees | | | A jumpy luggage scale, read several times |
+| Topic | Linear Regression | Logistic Regression | Decision Trees | Random Forest |
+|:---|:---|:---|:---|:---|
+| Meet the model | Taxi fare | Seat on the morning bus; a film rating for the squeeze | Post-office counter | Neighbours in a power cut |
+| The idea by hand | | | Forks and spoons | Three clocks that disagree |
+| Scoring | A football season | Cooking for a guest who might not come | | |
+| Reading the model | | | Hospital signs | |
+| Frame | Address given to a taxi driver | "Get something for dinner" | Asking a tailor to "make something nice" | Asking a hairdresser for "a bit shorter" |
+| Explore | Buying a used car | Viewing a flat | Second-hand bicycle | Walking round a campsite |
+| Clean | Proofreading a form | Phone contacts | Guest list | A spice shelf |
+| Split | Learning to drive | A recipe tested by someone else | Treasure hunt | A card trick |
+| Prepare | A travel adapter for a plug | A form read by a machine | Coins in a vending machine | Loose tomatoes at a self-service till |
+| Baseline | A bakery's hundred loaves | Walk or taxi | Open window or air cooler | Ordinary post or express |
+| How it works | Placing a bus stop | Placing a bus stop on the S-curve | A drawer of old pens | |
+| Growing | | | A cupboard into two boxes | |
+| Log loss | | Two strangers giving directions | | |
+| How it learns | Focusing binoculars | Heat under a rice pot | | |
+| Hyperparameters | Washing-machine settings | Looking for a ring on a beach | An editor's word limit | |
+| Fit | A tailor's measurements | Bus mornings | Key-cutting machine | |
+| Measure | Repeated readings at the doctor's | Whom to ring first | Shopping list | |
+| Validate | Phone signal in five rooms | Walk to the station | Directions to your home | |
+| Improve | Too-salty soup | Better facts | Newspaper photo under a magnifier; monthly subscriptions | |
+| Diagnose | Engine knock | | Worn shoe soles | |
+| Cut-off | | A phone call | Two alarms before a flight | |
+| Final test | Driving test | | Wrapped present | |
+| Explain | Itemised bill | | Mechanic showing the worn part | |
+| Save | Saving a game | | Labelled frozen meal | |
+| Combined effects | Salt and lemon | | | |
+| Ridge and lasso | A telegram charged by the word | Brakes | | |
+| Early stopping | | Whipping cream into butter | | |
+| Assumptions | The oven in a recipe | | | |
+| Statistics report | Opinion poll, plus or minus 3 | | | |
+| Rare yes | | Lost parcels | | |
+| Importance trap | | | Who talks most in a meeting | |
+| Predicting a number | | | Car-park price steps | |
+| Blanks | | | A watch without a price tag | |
+| Gini or entropy | | | Celsius and Fahrenheit | |
+| Many trees | | | A jumpy luggage scale, read several times | |
+| Why the trees must differ | | | | Notes borrowed from classmates |
 
 **Random forest elsewhere:** Module 6 of *Data Science & GenAI* uses bus passengers.
 
