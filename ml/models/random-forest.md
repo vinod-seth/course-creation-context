@@ -1,6 +1,6 @@
 # Model Sheet: Random Forest
 
-**Status:** Project approved on 2026-12-29. The dataset, Chapters 1 to 4 and the playground are written and checked. Chapter 5 and the quiz are next.
+**Status:** Project approved on 2026-12-29. The course is complete (v1.0.0): 27 lessons, the playground and the quiz.
 **Course type:** [Predict a group](../../../course-generation-guidelines/ml/course_types.md)
 
 ## The model

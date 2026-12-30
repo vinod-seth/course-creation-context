@@ -36,9 +36,11 @@ After choosing a new one, search the web for it (Core rule O1), log the search i
 | Assumptions | The oven in a recipe | | | |
 | Statistics report | Opinion poll, plus or minus 3 | | | |
 | Rare yes | | Lost parcels | | |
-| Importance trap | | | Who talks most in a meeting | |
-| Predicting a number | | | Car-park price steps | |
-| Blanks | | | A watch without a price tag | |
+| Importance trap | | | Who talks most in a meeting | A big bunch of keys and one lock |
+| Predicting a number | | | Car-park price steps | Asking five shops for a delivery time |
+| Blanks | | | A watch without a price tag | A letter without a postcode |
+| Extra-random trees | | | | Cutting a cake by eye |
+| Boosting | | | | Sanding a board in several passes |
 | Gini or entropy | | | Celsius and Fahrenheit | |
 | Many trees | | | A jumpy luggage scale, read several times | |
 | Why the trees must differ | | | | Notes borrowed from classmates |
